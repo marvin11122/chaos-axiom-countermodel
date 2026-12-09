@@ -1,5 +1,6 @@
 # Chaos Axiom Countermodel — codename `s8s8s90`
 
+[![Lean](https://github.com/marvin11122/chaos-axiom-countermodel/actions/workflows/lean.yml/badge.svg)](https://github.com/marvin11122/chaos-axiom-countermodel/actions/workflows/lean.yml)
 [![Lean](https://img.shields.io/badge/Lean-4.36.0-blue)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-master-orange)](https://github.com/leanprover-community/mathlib4)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
